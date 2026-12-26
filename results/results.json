@@ -1,0 +1,215 @@
+{
+  "sparkify: everything, cancel pages included": {
+    "rows": 448,
+    "users": 448,
+    "churners": 99,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.9999855286388237,
+        "auc_ci": [
+          0.9999543017327123,
+          1.0
+        ],
+        "average_precision": 0.9998989898989897,
+        "lift_top_10pct": 4.525252525252525
+      },
+      "Gradient boosting": {
+        "auc": 1.0,
+        "auc_ci": [
+          1.0,
+          1.0
+        ],
+        "average_precision": 1.0,
+        "lift_top_10pct": 4.525252525252525
+      },
+      "BiLSTM + attention": {
+        "auc": 0.9886110387543052,
+        "auc_ci": [
+          0.9795535403093159,
+          0.9950407431212807
+        ],
+        "average_precision": 0.9689926861990518,
+        "lift_top_10pct": 4.444803591470258
+      }
+    }
+  },
+  "sparkify: cancel pages removed": {
+    "rows": 448,
+    "users": 448,
+    "churners": 99,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.9085815171775057,
+        "auc_ci": [
+          0.8716578750610164,
+          0.9396105087689601
+        ],
+        "average_precision": 0.7713315336669937,
+        "lift_top_10pct": 4.042558922558922
+      },
+      "Gradient boosting": {
+        "auc": 0.9184046771439321,
+        "auc_ci": [
+          0.8848755257613578,
+          0.9475566279301312
+        ],
+        "average_precision": 0.8270757303921574,
+        "lift_top_10pct": 4.123007856341189
+      },
+      "BiLSTM + attention": {
+        "auc": 0.9027408758067785,
+        "auc_ci": [
+          0.8766013155260319,
+          0.9256999443899716
+        ],
+        "average_precision": 0.788313995349055,
+        "lift_top_10pct": 4.042558922558922
+      }
+    }
+  },
+  "sparkify: cancel pages and recency removed": {
+    "rows": 448,
+    "users": 448,
+    "churners": 99,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.6592544354722005,
+        "auc_ci": [
+          0.6046424001434182,
+          0.7173307473175968
+        ],
+        "average_precision": 0.3457030692681673,
+        "lift_top_10pct": 1.6894276094276095
+      },
+      "Gradient boosting": {
+        "auc": 0.6304390610980869,
+        "auc_ci": [
+          0.5804313415806259,
+          0.6867221104955626
+        ],
+        "average_precision": 0.35808815270022915,
+        "lift_top_10pct": 2.0313355780022446
+      },
+      "BiLSTM + attention": {
+        "auc": 0.7819686839744147,
+        "auc_ci": [
+          0.7513637701711992,
+          0.8150307802768403
+        ],
+        "average_precision": 0.5267897412949516,
+        "lift_top_10pct": 2.775488215488216
+      }
+    }
+  },
+  "sparkify: forecast": {
+    "rows": 2227,
+    "users": 412,
+    "churners": 122,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.6349947431953583,
+        "auc_ci": [
+          0.5809831263414122,
+          0.6937970316715298
+        ],
+        "average_precision": 0.107832238934863,
+        "lift_top_10pct": 2.3247371903256635
+      },
+      "Gradient boosting": {
+        "auc": 0.5985759900315408,
+        "auc_ci": [
+          0.5528903775113604,
+          0.655967324833607
+        ],
+        "average_precision": 0.09804390086718592,
+        "lift_top_10pct": 2.144651915018746
+      },
+      "BiLSTM + attention": {
+        "auc": 0.6095050815778202,
+        "auc_ci": [
+          0.5645710110861656,
+          0.6624612995689234
+        ],
+        "average_precision": 0.09325283019980331,
+        "lift_top_10pct": 2.1446519150187457
+      }
+    },
+    "registration date only": {
+      "auc": 0.5593489350103189,
+      "auc_ci": [
+        0.4951056644592308,
+        0.6240127397581827
+      ],
+      "average_precision": 0.0709038481788712,
+      "lift_top_10pct": 1.276968315812688
+    }
+  },
+  "telco: sequences made from the answer": {
+    "rows": 7043,
+    "users": 7043,
+    "churners": 1869,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.844055080108945,
+        "auc_ci": [
+          0.8336987307712331,
+          0.8539112722944219
+        ],
+        "average_precision": 0.6514408990685417,
+        "lift_top_10pct": 2.8610367570163913
+      },
+      "Gradient boosting": {
+        "auc": 0.8481541654852026,
+        "auc_ci": [
+          0.8381605673064899,
+          0.8570505118427494
+        ],
+        "average_precision": 0.6629451862881062,
+        "lift_top_10pct": 2.8583603896103895
+      },
+      "BiLSTM + attention": {
+        "auc": 0.9672033098364192,
+        "auc_ci": [
+          0.9631852311364658,
+          0.9706406718591898
+        ],
+        "average_precision": 0.9250351150288024,
+        "lift_top_10pct": 3.757619838027141
+      }
+    }
+  },
+  "telco: sequences made without the answer": {
+    "rows": 7043,
+    "users": 7043,
+    "churners": 1869,
+    "models": {
+      "Logistic regression": {
+        "auc": 0.844055080108945,
+        "auc_ci": [
+          0.8336987307712331,
+          0.8539112722944219
+        ],
+        "average_precision": 0.6514408990685417,
+        "lift_top_10pct": 2.8610367570163913
+      },
+      "Gradient boosting": {
+        "auc": 0.8481541654852026,
+        "auc_ci": [
+          0.8381605673064899,
+          0.8570505118427494
+        ],
+        "average_precision": 0.6629451862881062,
+        "lift_top_10pct": 2.8583603896103895
+      },
+      "BiLSTM + attention": {
+        "auc": 0.8469875409065742,
+        "auc_ci": [
+          0.83705584117886,
+          0.8559496017082081
+        ],
+        "average_precision": 0.664890505774475,
+        "lift_top_10pct": 2.8904767984824162
+      }
+    }
+  }
+}
